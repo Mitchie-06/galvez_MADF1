@@ -16,3 +16,4 @@ Student Registration and Profile Management Application
 3. Run `flutter run -d web-server --web-hostname 0.0.0.0 --web-port 3000`. 
 4. Open forwarded port 3000. 
 ## Documentation
+Submitted separately as one PDF through Microsoft Teams.
